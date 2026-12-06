@@ -1,0 +1,2 @@
+# android-studio-on-android
+手机上的安卓studio 可以通过此安装包运行安卓五至安卓17的gsi也可导入自定义版本运行任意安卓系统
